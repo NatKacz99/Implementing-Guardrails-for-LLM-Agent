@@ -1,0 +1,1 @@
+This project implements guardrails and structured outputs for sending cold sales emails by AI agent. I used the following language models: gemini-2.0-flash, llama-3.3-70b-versatile, anthropic/claude-sonnet-4.5 and SendGrid platform for sending emails.
